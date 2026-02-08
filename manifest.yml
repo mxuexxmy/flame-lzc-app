@@ -1,0 +1,24 @@
+lzc-sdk-version: "0.1"
+name: Flame
+package: xyz.mxue.flame
+version: 0.0.1
+description: Flame 是您的懒猫微服的自托管起始页。使用内置编辑器轻松管理您的应用程序和书签。
+homepage: https://github.com/pawelmalak/flame
+author: pawelmalak
+application:
+  subdomain: flame
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://flame.xyz.mxue.flame.lzcapp:5005/
+services:
+  flame:
+    image: registry.lazycat.cloud/mxuexxmy/pawelmalak/flame:ed331453caf5ad16
+    environment:
+      - PASSWORD=lazycatcloud
+    binds:
+      - /lzcapp/var/data:/app/data
+      - /lzcapp/var/docker.sock:/var/run/docker.sock

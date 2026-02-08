@@ -1,0 +1,32 @@
+{
+  "name": "Flame",
+  "package": "xyz.mxue.flame",
+  "description": "Flame 是您的懒猫微服的自托管起始页。使用内置编辑器轻松管理您的应用程序和书签。",
+  "homepage": "https://github.com/pawelmalak/flame",
+  "author": "pawelmalak",
+  "app_features": [],
+  "subdomain": "flame",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "flame_5210_5005": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_pawelmalak_flame": {
+    "originalImage": "pawelmalak/flame",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/pawelmalak/flame:ed331453caf5ad16",
+    "timestamp": "2025-03-08T08:19:19.057Z"
+  },
+  "flame_volume_/app/data_action": "emptyDir",
+  "flame_volume_/app/data_location": "app_data",
+  "flame_volume_/var/run/docker.sock_action": "emptyDir",
+  "flame_volume_/var/run/docker.sock_location": "app_data"
+}
